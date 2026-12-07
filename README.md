@@ -1,46 +1,20 @@
 # Hi, I'm Fatma Alzhraa Hosny
 
-**Cybersecurity Specialist (Reverse Engineering & Malware Analysis) | Full-Stack Software Developer | Competitive Programmer**
+**Reverse Engineering & Malware Analysis | Network Security**
 
----
+I analyze binaries, study malware behavior, and work with network security (CCNA / NTI Network Security & ITI Mahara-Tech Malware Analysis), alongside full-stack development (JavaScript, React, Next.js, Laravel, Flutter).
 
-## About Me
+![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-111827?style=for-the-badge&logo=linux&logoColor=white)
+![Malware Analysis](https://img.shields.io/badge/Malware_Analysis-1f2937?style=for-the-badge&logo=gnu&logoColor=white)
+![Network Security](https://img.shields.io/badge/Network_Security_(CCNA)-0f172a?style=for-the-badge&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-I focus on **binary reverse engineering**, **malware analysis**, and **network security**, alongside building full-stack web and mobile applications. I enjoy dissecting how software behaves under the hood, solving algorithmic problems in C++, and shipping reliable applications end to end.
-
-- **Security Focus:** Binary reverse engineering, malware analysis, network security (CCNA / NTI Network Security), and CTF problem solving
-- **Software Development:** Building production web and mobile apps with JavaScript, React, Next.js, Laravel, Django, and Flutter
-- **Community & Mentoring:** Competitive programmer (ECPC participant) and C++ problem-solving mentor for university peers
-
----
-
-## Tech & Tool Stack
-
-**Security & Reverse Engineering:**  
-Malware Analysis | Binary Reverse Engineering | Network Security (CCNA) | Wireshark | Linux
-
-**Languages:**  
-C | C++ | Python | JavaScript | PHP | Dart | SQL | Bash
-
-**Web & Mobile Development:**  
-React | Next.js | Laravel | Inertia.js | Filament | Tailwind CSS | Django | Flutter
-
-**Databases & Tools:**  
-MySQL | SQLite | Git | Linux
-
----
-
-## Highlights & Activities
-
-- **Malware Analysis & Cybersecurity Training:** Completed the Malware Analysis path and Cybersecurity fundamentals on ITI Mahara-Tech, plus NTI Network Security certification (CCNA)
-- **Full-Stack & Mobile Engineering:** Built and deployed **EgyptVista** (Laravel, React, Inertia.js, Tailwind CSS, Filament) and developed **LUXORA** (Flutter, Laravel, MySQL)
-- **Competitive Programming & Mentoring:** ECPC participant and C++ problem-solving mentor helping students prepare for ECPC/ICPC contests
-- **Community Volunteering:** Volunteered at Aswan CTF (event operations & contestant coordination) and contributed to university tech communities (ICPC Luxor Community & IEEE Luxor)
-
----
-
-## Connect
-
-- **Portfolio:** [Your Portfolio URL once deployed]
-- **LinkedIn:** [linkedin.com/in/fatema-hosny](https://www.linkedin.com/in/fatema-hosny/)
-- **Email:** fatmaa.alzhraa.hosny@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatema-hosny/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fatmaa.alzhraa.hosny@gmail.com)
