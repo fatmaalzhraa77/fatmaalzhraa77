@@ -1,54 +1,46 @@
-# 👋 Hi there, I'm Fatma Hosny
+# Hi, I'm Fatma Alzhraa Hosny
 
-🎯 Penetration Tester | 🛡️ Cybersecurity Enthusiast | 🧨 Red Team Practitioner  
-💻 Competitive Programmer | 🔐 OWASP-Aware | 🎓 computer science Student
-
----
-
-## 🧠 About Me
-
-I'm a cybersecurity-focused student deeply passionate about **offensive security**, **penetration testing**, and **red teaming operations**.I enjoy the thrill of identifying vulnerabilities.
-
-- 🧪 Practicing red teaming, web app hacking, and privilege escalation  
-- 🔭 Currently exploring advanced attack simulation techniques  
-- 🤖 Enjoy automating reconnaissance and exploitation using Python & Bash  
-- 💬 Advocate of ethical hacking and proactive defense strategies
+**Cybersecurity Specialist (Reverse Engineering & Malware Analysis) | Full-Stack Software Developer | Competitive Programmer**
 
 ---
 
-## 🛠️ Tech & Tool Stack
+## About Me
 
-**Languages & Scripting:**  
-Python | C | C++ | C# | Bash | HTML/CSS | SQL  
+I focus on **binary reverse engineering**, **malware analysis**, and **network security**, alongside building full-stack web and mobile applications. I enjoy dissecting how software behaves under the hood, solving algorithmic problems in C++, and shipping reliable applications end to end.
 
-**Offensive Security Tools:**  
-Nmap | Burp Suite | Nikto | Gobuster | Hydra | Metasploit | Wireshark | sqlmap | Netcat  
-
-**Environments & Platforms:**  
-Kali Linux | Parrot OS | Hack The Box | TryHackMe | OWASP Juice Shop 
-
-**Frameworks & Security Concepts:**  
-OWASP Top 10 | MITRE ATT&CK | Post-exploitation | Social Engineering | Privilege Escalation  
+- **Security Focus:** Binary reverse engineering, malware analysis, network security (CCNA / NTI Network Security), and CTF problem solving
+- **Software Development:** Building production web and mobile apps with JavaScript, React, Next.js, Laravel, Django, and Flutter
+- **Community & Mentoring:** Competitive programmer (ECPC participant) and C++ problem-solving mentor for university peers
 
 ---
 
-## 🏆 Achievements & Activities
+## Tech & Tool Stack
 
-- 🥇 Active penetration tester and red teamer in training  
-- 💡 Security-certified with solid understanding of the **OWASP Top 10**  
-- 🏁 Competitive Programmer (ECPC 2022 & 2023 participant)  
-- 🛡️ Technical member of **ICPC Luxor Community**  
-- 🌐 Head of Public Relations at **IEEE Luxor**, focusing on technical outreach  
-- 🔍 Skilled in analyzing vulnerable apps and designing attack scenarios  
-- 🧠 Always exploring new vulnerabilities, CVEs, and hacking techniques  
+**Security & Reverse Engineering:**  
+Malware Analysis | Binary Reverse Engineering | Network Security (CCNA) | Wireshark | Linux
 
----
+**Languages:**  
+C | C++ | Python | JavaScript | PHP | Dart | SQL | Bash
 
+**Web & Mobile Development:**  
+React | Next.js | Laravel | Inertia.js | Filament | Tailwind CSS | Django | Flutter
 
-## 📫 Let's Connect
-
-- 🔗 LinkedIn:https://www.linkedin.com/in/fatema-hosny-b17b9a291/
+**Databases & Tools:**  
+MySQL | SQLite | Git | Linux
 
 ---
 
-> 🧠 “Attack like a red teamer, defend like a blue teamer.”
+## Highlights & Activities
+
+- **Malware Analysis & Cybersecurity Training:** Completed the Malware Analysis path and Cybersecurity fundamentals on ITI Mahara-Tech, plus NTI Network Security certification (CCNA)
+- **Full-Stack & Mobile Engineering:** Built and deployed **EgyptVista** (Laravel, React, Inertia.js, Tailwind CSS, Filament) and developed **LUXORA** (Flutter, Laravel, MySQL)
+- **Competitive Programming & Mentoring:** ECPC participant and C++ problem-solving mentor helping students prepare for ECPC/ICPC contests
+- **Community Volunteering:** Volunteered at Aswan CTF (event operations & contestant coordination) and contributed to university tech communities (ICPC Luxor Community & IEEE Luxor)
+
+---
+
+## Connect
+
+- **Portfolio:** [Your Portfolio URL once deployed]
+- **LinkedIn:** [linkedin.com/in/fatema-hosny](https://www.linkedin.com/in/fatema-hosny/)
+- **Email:** fatmaa.alzhraa.hosny@gmail.com
